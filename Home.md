@@ -12,4 +12,6 @@ Here are the list of files to show the relevant concepts and technical details o
 
     [User Manual.docx](https://github.com/usc-collaboration-1/Risk_Prediction_Model_Calibration/blob/master/docs/User%20Manual.docx)
 
+4. Code structure description:
 
+    [Overview of Source Code.docx](https://github.com/usc-collaboration-1/Risk_Prediction_Model_Calibration/blob/master/docs/Overview%20of%20Souce%20Code.docx)
