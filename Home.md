@@ -6,7 +6,7 @@ Here are the list of files to show the relevant concepts and technical details o
 
 2. The report of data collection and experiment steps:
 
-[Guideline for Risk Prediction v1.0](https://github.com/usc-collaboration-1/Risk_Prediction_Model_Calibration/blob/master/docs/Empirical%20Study%20and%20Results/Guideline%20for%20Risk%20Prediction%20v1.0.pdf)
+[Guideline for Risk Prediction v1.0.pdf](https://github.com/usc-collaboration-1/Risk_Prediction_Model_Calibration/blob/master/docs/Empirical%20Study%20and%20Results/Guideline%20for%20Risk%20Prediction%20v1.0.pdf)
 
 3. User manual:
 
